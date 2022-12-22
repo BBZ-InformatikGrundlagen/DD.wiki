@@ -11,6 +11,6 @@ MicroBit Projekt: Plantage
     - zu heiss = über 20°C Ventilator = 50% , über 30°C Ventilator = 100%
 * Gepflanzte Pflanzen in Matrix (Matrix = 5x5 Feld) anzeigen, Pflanzenname und Höhe der Pflanzen in jedem Feld anzeigen
 
-* * Zusatz:
+* Zusatz:
 * * Feuchtigkeit messen (= Feuchtigkeit in % 0 bis 100) , automatisiert bewässern (= blaue LED) / unter 60% = 4 Sek. , unter 80% = 2 Sek. , über 80% = 0 Sek.
 * * * Wachstumsprozess: Täglich ( um 20:00 Uhr) ein Foto schiessen und in Datenbank legen
