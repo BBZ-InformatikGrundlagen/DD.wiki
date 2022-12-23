@@ -1,4 +1,4 @@
-Herzlich wilkommen im Wiki des MicroBit Projekts: Plantage.
+## Herzlich wilkommen im Wiki des MicroBit Projekts: Plantage.
 
 Ziel diese Projekts ist es, eine Steuerung für eine Plantage zu entwickeln.
 
