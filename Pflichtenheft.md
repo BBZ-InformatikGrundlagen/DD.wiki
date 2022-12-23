@@ -10,6 +10,6 @@
 * Gepflanzte Pflanzen in Matrix (Matrix = 5x5 Feld) auf PC anzeigen, Pflanzenname und Höhe der Pflanzen in jedem Feld anzeigen
 
 # Zusatz:
-    - Feuchtigkeit messen (= Feuchtigkeit in % 0 bis 100) , automatisiert bewässern (= blaue LED) / unter 60% = 4 Sek. , unter 80% = 2 Sek. , über 80% = 0 Sek.
-    - Wachstumsprozess: Täglich (um 20:00 Uhr) ein Foto schiessen und in Datenbank legen
-    - Statusanzeige der Plantage auf PC
+* Feuchtigkeit messen (= Feuchtigkeit in % 0 bis 100) , automatisiert bewässern (= blaue LED) / unter 60% = 4 Sek. , unter 80% = 2 Sek. , über 80% = 0 Sek.
+* Wachstumsprozess: Täglich (um 20:00 Uhr) ein Foto schiessen und in Datenbank legen
+* Statusanzeige der Plantage auf PC
